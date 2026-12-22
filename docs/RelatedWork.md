@@ -6,7 +6,7 @@
 
 [William Paulsen (2016), pp. 86–87](https://doi.org/10.11568/kjm.2016.24.1.81) studies a truncation of Julia's equation. The Julia system and the direct truncation of Abel's equation in the same paper are different systems. [Enes Unal's preprint](https://doi.org/10.5281/zenodo.25332789) and [Lean repository](https://github.com/enesunal/finite-julia-tetration/tree/cb14abe0b41b1e7cfc0a9acbed90203185b2d4e2) address the convergence of the Julia polynomials to the normalized Kneser field on a complex neighborhood of the real interval. They also address reconstruction on compact real height intervals and failure of convergence throughout a larger disk.
 
-The correspondence is exact. With $a=e$, the degree-at-most-$k$ comparison polynomial in [our argument](Welding.md) satisfies
+The correspondence is exact. With $a=e$, the comparison polynomial of degree at most $k$ in [our argument](Welding.md) satisfies
 
 ```math
 P_k(0)=1,\qquad P_k(e^z)-e^zP_k(z)=O(z^k).
@@ -58,7 +58,7 @@ Run `python -B checks/cubic.py` for an [exact rational check](../checks/cubic.py
 | Real fixed points | [Kuczma (1980)](https://doi.org/10.4064/ap-38-1-95-100) studies regular fractional iteration of convex maps. [Kouznetsov and Trappmann (2010)](https://mizugadro.mydns.jp/PAPERS/2010sqrt2.pdf) distinguish regular branches at base $\sqrt 2$. [Trappmann and Kouznetsov (2012)](https://mizugadro.mydns.jp/PAPERS/2012e1eMcom2590.pdf) treat the critical base. | [Convergence below and at the threshold](General/RealFixed.md) and [a common error bound](../TetrationEnergy/Single/RealFixed/Uniform/Conclusion.lean) for the energy minimizers. |
 | Real shape conditions | In 2007 the [Tetration Forum](https://tetrationforum.org/showthread.php?tid=48) discussed log-convexity of the first derivative and [its limitations as a uniqueness test](https://tetrationforum.org/printthread.php?tid=6). These are historical discussions. | [The exact threshold](../TetrationEnergy/Single/Above/Sharp.lean) for eventual convexity of $\log T'$ in a specified class of real solutions. This condition differs from convexity of $\log T$. |
 | Variational interpolation | [Schoenberg (1964)](https://pmc.ncbi.nlm.nih.gov/articles/PMC300377/) is a classical reference for splines with an integrated squared derivative penalty. | Here the endpoint derivatives are linked by Julia's equation. Uniqueness also requires excluding freedom in the polynomial nullspace of the penalty. |
-| Other Lean work | [O-minimality with Kneser's tetration](https://github.com/agerko1729/o-minimality/tree/main/papers/kneser) treats definability and identification of the base-$e$ function. | The main statements in this repository concern minimizers, convergence rates and real shape selection. |
+| Other Lean work | [O-minimality with Kneser's tetration](https://github.com/agerko1729/o-minimality/tree/main/papers/kneser) treats definability and identification of the function at base $e$. | The main statements in this repository concern minimizers, convergence rates and real shape selection. |
 
 ## Scope of the search
 

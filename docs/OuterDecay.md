@@ -21,9 +21,9 @@
 ## Lean으로 검증한 나머지 과정
 
 1. $`T_x(z)`$를 $`x`$에서 $`k-1`$차까지 전개한 다항식이라 하자. [부분적분의 합](../TetrationEnergy/Transport.lean#L46)에서 이웃한 항이 상쇄된다.
-   ```math
-   T_m(z)-T_t(z)=\int_t^m\frac{(z-x)^{k-1}}{(k-1)!}u_k(x)\,dx.
-   ```
+```math
+T_m(z)-T_t(z)=\int_t^m\frac{(z-x)^{k-1}}{(k-1)!}u_k(x)\,dx.
+```
    양 끝에서 거리가 $`r`$ 이하면 적분의 절댓값은 $`\|u_k\|_2r^{k-1}/(k-1)!`$ 이하다. $`\max(Y/2,m,1-m)<r<Y`$로 잡으면 [에너지 상한](../TetrationEnergy/Recenter.lean)에서 $`O(\log k)(r/Y)^k`$를 얻는다.
 2. [끝점 접합식](../TetrationEnergy/EndpointJets.lean)으로 $`E_k=T_1\circ f-f'T_0`$의 0차부터 $`k-1`$차까지 0에서 사라진다. [최대절댓값 원리](../TetrationEnergy/EndpointDecay.lean)로 반지름을 절반으로 줄이면 상한에 $`2^{-k}`$가 붙는다. 1번과 합치면 실제 오차 $`F_k=T_m\circ f-f'T_m`$가 0 근방에서 지수적으로 작아진다.
 3. [공통 영역](../TetrationEnergy/Lens.lean) $`\{|z-m|<Y,\ |f(z)-m|<Y\}`$ 안에서 허수부를 줄인 뒤 실축을 따라 0까지 갈 수 있다. [원환 위의 최대절댓값 원리](../TetrationEnergy/Annulus.lean)를 $`F_k(z)^n/(z-x)^k`$에 적용해 감쇠를 [콤팩트 집합 전체로 전달](../TetrationEnergy/Propagation.lean)한다. 두 호의 합집합에서 $`|F_k|\le C\log k\,e^{-\beta k}`$이다. $`\beta`$는 호에 따라 달라질 수 있다.

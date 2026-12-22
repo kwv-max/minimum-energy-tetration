@@ -10,7 +10,7 @@
 
 모든 $`a>1,\ k\ge1`$에서 [원래 문제](TetrationEnergy/Single/Problem.lean)의 $`k`$차 미분 제곱적분을 최소화하는 함수는 유일하며 차수 $`2k-1`$ 이하인 다항식이다. 두 구간에서 밑의 조건만으로 수렴을 Lean으로 증명했다.
 
-**실수 고정점이 있는 $`1<a\le e^{1/e}`$** 에서는 [첫 고정점 $`p`$ 아래의 정규화 해](TetrationEnergy/Single/RealFixed/Conclusion.lean)를 얻는다. 복원한 높이 함수와 각 고정 차수 도함수의 오차는 높이 $`(-2,\infty)`$ 전체에서 $`O(1/k)`$이다. 두 고정점 $`p<q`$가 있으면 [강화한 상한](TetrationEnergy/Single/RealFixed/Geometric/Conclusion.lean) $`O(k(p/q)^k)`$이 성립한다. 밑 $`\sqrt2`$에서는 $`O(k/2^k)`$이다. [수기 증명](docs/General/RealFixed.md)과 [더 빠른 상한](docs/General/Faster.md)을 함께 볼 수 있다.
+**실수 고정점이 있는 $`1<a\le e^{1/e}`$** 에서는 [첫 고정점 아래의 정규화 해](TetrationEnergy/Single/RealFixed/Conclusion.lean)를 얻는다. 복원한 높이 함수와 각 고정 차수 도함수의 오차는 높이 $`(-2,\infty)`$ 전체에서 $`O(1/k)`$이다. 두 고정점 $`p<q`$가 있으면 [강화한 상한](TetrationEnergy/Single/RealFixed/Geometric/Conclusion.lean) $`O(k(p/q)^k)`$이 성립한다. 밑 $`\sqrt2`$에서는 $`O(k/2^k)`$이다. [수기 증명](docs/General/RealFixed.md)과 [더 빠른 상한](docs/General/Faster.md)을 함께 볼 수 있다.
 
 밑을 바꾸어도 [공통 상한](TetrationEnergy/Single/RealFixed/Uniform/Conclusion.lean) $`C/k`$가 속도의 고정 차수 미분과 복원한 높이 함수값에 적용된다. [높이 보간식](docs/General/Selection.md)과 [더 빠른 수기 상한](docs/General/UniformBase.md)을 따로 정리했다.
 

@@ -40,7 +40,7 @@ $`0<\theta<\pi`$에 대해
 $`a(\theta)`$는 엄격히 증가한다. $`\nu=3/2`$의 유일한 해를 $`\theta_1`$이라 놓고 $`a_1=a(\theta_1)`$로 정의한다. [Lean의 경계 정리](../TetrationEnergy/Single/General/TraceCut.lean)는 $`2.75457096<\theta_1<2.75457097`$, $`6285.635<\log a_1<6285.639`$, 그리고 $`\nu-1>1/2\iff a<a_1`$을 보인다. 이 정리가 증명하는 것은 적용 조건과 그 경계다.
 
 1. **밑 $`2`$에서 $`e`$까지**는 [12개 닫힌 구간](../TetrationEnergy/Single/Range/Rows.lean)으로 덮어 모든 실수에 대한 부등식을 Lean에서 검증했다. [오차 상한](../TetrationEnergy/Single/Range/Rate.lean)은 $`O_a(k^{-2(\nu-1)})`$이다.
-2. **수기 증명의 기하 부분**은 [$`0<\theta\le\pi/2`$](General/SmallAngle.md), [$`\pi/2\le\theta\le1.73`$](General/Beyond.md), [$`1.7\le\theta\le2.712`$](General/Strip.md)와 [$`2.712\le\theta\le2.755`$](General/TraceStrip.md)에서 확인했다. [기존 가중치의 경계](../TetrationEnergy/Single/General/WeightCut.lean)는 $`\theta\approx2.71196165`$다. 큰 각도에서는 [띠 좌표의 보정](General/Correction.md)을 쓴다.
+2. **수기 증명의 기하 부분**은 [0 < θ ≤ π/2](General/SmallAngle.md), [π/2 ≤ θ ≤ 1.73](General/Beyond.md), [1.7 ≤ θ ≤ 2.712](General/Strip.md)와 [2.712 ≤ θ ≤ 2.755](General/TraceStrip.md)에서 확인했다. [기존 가중치의 경계](../TetrationEnergy/Single/General/WeightCut.lean)는 $`\theta\approx2.71196165`$다. 큰 각도에서는 [띠 좌표의 보정](General/Correction.md)을 쓴다.
 3. **수기 증명의 수렴 부분**은 [극한의 분류](General/Lift.md), [푸리에 부등식](General/WeightedSymbol.md), [끝값을 빼는 보정](General/Trace.md), [실제 최소해로의 전달](General/VerticalCut.md)을 결합한다. 원래 가중치의 경계에서 생기는 빈틈은 양쪽 복소 고정점에서 다항식과 같은 값을 갖는 일차식을 빼서 처리했다. 이 경로의 전체 논증은 Lean 검증이 남아 있다.
 
 ## 재검증

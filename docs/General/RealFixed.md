@@ -12,7 +12,7 @@
 ```
 첫 줄의 $`q`$는 큰 쪽 고정점이다. [이 지수 상한과 두 고정점의 존재](../../TetrationEnergy/Single/RealFixed/Geometric/Conclusion.lean)는 Lean으로 확인했다. $`s=q/p>1`$을 먼저 고르면 $`\mu=\log s/(s-1),\ p=e^\mu,\ q=sp,\ a=e^{\mu/p}`$가 된다. $`H(0)=1,\ H(f)=f'H`$이고 $`H`$는 $`[0,p]`$까지 $`C^1`$인 유일한 정규화 속도다. $`[0,p)`$에서는 양수이고 실해석적이다. $`p=q=e`$인 경계에서도 극한이 결정된다. (1)은 각 $`m`$을 고정한 뒤 충분히 큰 $`k\ge m+2`$에 대한 상한이다.
 
-결론은 이 글의 직접 증명으로 얻는다. 고정점에서 정해지는 정칙 반복의 배경으로 [밑 $`\sqrt2`$에서의 네 가지 반복](https://mizugadro.mydns.jp/PAPERS/2010sqrt2.pdf)과 [임계 밑의 두 가지 반복](https://mizugadro.mydns.jp/PAPERS/2012e1eMcom2590.pdf)을 참조할 수 있다. 여기서 논의하는 해는 실수 고정점 **아래쪽**에서 증가하고 높이 0에서 값이 1인 가지다.
+결론은 이 글의 직접 증명으로 얻는다. 고정점에서 정해지는 정칙 반복의 배경으로 [밑 √2에서의 네 가지 반복](https://mizugadro.mydns.jp/PAPERS/2010sqrt2.pdf)과 [임계 밑의 두 가지 반복](https://mizugadro.mydns.jp/PAPERS/2012e1eMcom2590.pdf)을 참조할 수 있다. 여기서 논의하는 해는 실수 고정점 **아래쪽**에서 증가하고 높이 0에서 값이 1인 가지다.
 
 ## 1. 양의 계수로 된 접합식
 
